@@ -179,3 +179,12 @@ Thumbs.db
 # Local IDE/agent config (machine-specific, never commit)
 .codebuddy/
 .mcp.json
+
+# === Allow project DLLs and local package sources that were previously missed ===
+!Assets/**/*.dll
+!Packages/**/*.dll
+!LocalPackages/
+!LocalPackages/**/*.dll
+# These two are ignored as directories, so unignore the directory first
+!Assets/ThirdParts/Sirenix/
+!Assets/Wwise/
