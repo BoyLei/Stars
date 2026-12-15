@@ -2961,7 +2961,7 @@ namespace StarProject.Game.Entity.VitalSigns
                 // 特效
                 for (int j = 0; j < fXJsons.Count; j++)
                 {
-                    FXJson fXJson = fXJsons[i];
+                    FXJson fXJson = fXJsons[j];
                     if (!LocalFxManager.Instance.CheckEffectNeedPlay(fXJson, startTime))
                     {
                         SGF.Debuger.Log($"[NPCEntityBase] PlayTargetsEffect fXJson: {fXJson.EffectName} starTime: {startTime} 大于 {fXJson.Duration}, 跳过播放");
